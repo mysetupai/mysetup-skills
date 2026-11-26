@@ -10,7 +10,7 @@
       "name": "mysetup",
       "source": "./plugins/mysetup",
       "description": "Keep your setup page on mysetup.ai up to date and compare it with how other people work with AI.",
-      "version": "1.0.0"
+      "version": "1.0.1"
     }
   ]
 }

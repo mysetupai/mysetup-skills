@@ -17,7 +17,7 @@ In any other agent that reads Agent Skills, copy the folders in `plugins/mysetup
 
 - `plugins/mysetup/skills/update-my-setup`: keeps your setup page current by saving a private draft for you to review.
 - `plugins/mysetup/skills/compare-setup`: compares someone else's public setup with how you work.
-- `plugins/mysetup/.mcp.json`: the connection to `https://mysetup.ai/mcp`.
+- `plugins/mysetup/.mcp.json` and `plugins/mysetup/mcp.json`: the connection to `https://mysetup.ai/mcp`, in the two file names different agents read.
 
 Saving never publishes. Your page changes only after you have reviewed the exact version.
 
