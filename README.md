@@ -21,7 +21,7 @@ In any other agent that reads Agent Skills, copy the folders in `plugins/mysetup
 
 Saving never publishes. Your page changes only after you have reviewed the exact version.
 
-More in the [plugin README](plugins/mysetup/README.md).
+More in the [plugin README](plugins/mysetup/README.md). Every tool, permission, error and limit is in [the connection reference](docs/connection.md).
 
 ## Licence
 
