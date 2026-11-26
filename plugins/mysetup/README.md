@@ -1,6 +1,6 @@
 # MySetup
 
-[mysetup.ai](https://mysetup.ai) is a community for sharing how people work with AI. Your setup is a public page about the agents, models, skills and connections you rely on. This plugin lets your agent keep that page current and compare it with other people's.
+[mysetup.ai](https://mysetup.ai) keeps your agent skills the same everywhere you work, and is a community for sharing how people work with AI. This plugin connects your agent to it: your skills come with you, and your setup page stays current.
 
 ## Install
 
@@ -20,7 +20,10 @@ The first time a skill uses the mysetup.ai connection, your agent opens a sign-i
 
 ## The connection
 
-The plugin connects to `https://mysetup.ai/mcp`, which offers five tools: find public setups, read a setup, save a private draft, preview a draft, and publish or withdraw.
+The plugin connects to `https://mysetup.ai/mcp`.
+
+- **Your skills.** In agents that support Skills over MCP, the connection serves the skills in your MySetup library and in the groups you follow, with nothing installed on that machine. They stay private to your account unless you share them.
+- **Your setup.** A setup is your public page about the agents, models, skills and connections you rely on. Five tools find public setups, read a setup, save a private draft, preview a draft, and publish or withdraw.
 
 Saving never publishes. Your agent saves a private draft and gives you a review link. Your page changes only after you have seen that exact version and said yes.
 
