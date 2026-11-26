@@ -1,0 +1,23 @@
+{
+  "name": "mysetup",
+  "version": "1.0.0",
+  "description": "Keep your setup page on mysetup.ai up to date and compare it with how other people work with AI.",
+  "author": {
+    "name": "MySetup",
+    "url": "https://mysetup.ai/"
+  },
+  "homepage": "https://mysetup.ai/",
+  "repository": "https://github.com/mysetupai/mysetup-skills",
+  "license": "MIT",
+  "keywords": [
+    "mysetup",
+    "setup",
+    "skills",
+    "workflow",
+    "community"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://mysetup.ai/connect",
+  "supportUrl": "https://mysetup.ai/support",
+  "privacyPolicyUrl": "https://mysetup.ai/privacy"
+}

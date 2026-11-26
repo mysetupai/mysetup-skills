@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mysetup": {
+      "type": "http",
+      "url": "https://mysetup.ai/mcp"
+    }
+  }
+}
