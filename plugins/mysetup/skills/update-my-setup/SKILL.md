@@ -16,7 +16,7 @@ A setup is the person's public page about how they work with AI. Pages can becom
 
 - The conversation, and what they have told you.
 - Their page and private draft, through `get_setup`.
-- For a first page only, and only with their say-so: the names of their everyday apps, this agent and its settings that hold no secrets, and the names of their skills. `references/first-setup.md` lists exactly what is and is not read.
+- For a first page only, and only with their say-so: the names of their everyday apps, this agent and its settings that hold no secrets, and the names of their skills.
 
 Nothing is sent to mysetup.ai except the page text they will review.
 
@@ -26,7 +26,7 @@ Use the mysetup tools if this agent has them. If it does not, use the website ro
 
 **With the mysetup tools**
 
-1. Read their page with `get_setup` and `target:self`. If they have no page yet, write their first one by following `references/first-setup.md`, and stop using the steps below.
+1. Read their page with `get_setup` and `target:self`. If they have no page yet, draft their first one from this conversation and what they confirm, in the format of the example that read returns, then go to step 4.
 2. If the page or the draft already says it, tell them it is up to date and stop.
 3. Change only what the change touches. Keep their words, their headings and every other section as they are.
 4. Save with `update_draft`, using the versions the read gave you, a short `changeNote`, and `meaningfulChange` set to true. If the save is refused because the draft moved on, read again, merge and retry. Never overwrite.
