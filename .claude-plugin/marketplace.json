@@ -10,7 +10,7 @@
       "name": "mysetup",
       "source": "./plugins/mysetup",
       "description": "Use your MySetup skills in your agent and keep your setup page on mysetup.ai up to date.",
-      "version": "1.0.2"
+      "version": "1.0.3"
     }
   ]
 }
